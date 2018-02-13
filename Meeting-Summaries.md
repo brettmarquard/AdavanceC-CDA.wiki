@@ -17,7 +17,7 @@ Discussion item:
 ## 02/8/2018 - Encounter Document Design
 Decisions:
  1. One encounter summary document per encounter* (Outpatient/Ambulatory Summary; Inpatient/Hospital Summary)
-    *  Initial document for  Outpatient/Ambulatory Summary will be Progress note
-    *  Initial document for Inpatient/Hospital Summary will be Discharge Summary
+    *  Primary document for  Outpatient/Ambulatory Summary will be Progress note
+    *  Primary document for Inpatient/Hospital Summary will be Discharge Summary
     *  This doesn't prohibit systems from sending more specific documents when requested (Procedure Report which occured within a broader hospital encounter)
  1. Require each section assert the time range of the information for each section
